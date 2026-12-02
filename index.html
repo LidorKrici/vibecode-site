@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="no-js" data-page="home">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>THEIA GROUP | Platforms, websites, interfaces and games</title>
+<meta name="description" content="We design and build platforms, websites, interfaces and games, end to end. Part of THEIA GROUP.">
+<meta name="theme-color" content="#06080d">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+
+<link rel="canonical" href="https://vibecode.co.il/">
+<link rel="alternate" hreflang="en" href="https://vibecode.co.il/">
+<link rel="alternate" hreflang="he" href="https://vibecode.co.il/he.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="THEIA GROUP | Platforms, websites, interfaces and games">
+<meta property="og:description" content="We design and build platforms, websites, interfaces and games, end to end. Part of THEIA GROUP.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://vibecode.co.il/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>(function(){var d=document.documentElement;d.classList.remove('no-js');d.classList.add('js');try{if(sessionStorage.getItem('arrive')){sessionStorage.removeItem('arrive');d.classList.add('arrive')}}catch(e){}if(location.protocol!=='file:'){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='assets/fonts/archivo-latin-wdth-normal.woff2';document.head.appendChild(l)}})();</script>
+<link rel="stylesheet" href="assets/app.css">
+<script type="speculationrules">{"prefetch":[{"urls":["work.html","games.html","about.html","contact.html"],"eagerness":"moderate"}]}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="mark" viewBox="0 0 100 100"><rect x="10" y="10" width="80" height="80" rx="16" fill="none" stroke="currentColor" stroke-width="9"/><rect x="34" y="34" width="32" height="32" rx="7" fill="currentColor"/></symbol></svg>
+<canvas class="gl" id="gl" aria-hidden="true"></canvas>
+
+<div class="pre" id="pre" aria-hidden="true">
+  <div class="pre__inner">
+    <div class="pre__blocks" id="preBlocks"><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="pre__row"><span class="pre__label">Opening</span><span class="pre__count mono ltr" id="preCount">000</span></p>
+  </div>
+</div>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <div class="nav__bar wrap">
+    <a class="nav__brand" href="index.html" aria-label="THEIA GROUP, Home"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#mark"/></svg><span class="nav__name">THEIA GROUP</span></a>
+    <nav class="nav__links" aria-label="Menu">
+      <a href="work.html">What we build</a>
+      <a href="games.html">Games</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav__tools">
+      <a class="nav__lang" href="he.html" lang="he" hreflang="he" aria-label="לגרסה בעברית">עברית</a>
+      <a class="btn btn--accent btn--sm nav__cta" href="contact.html">Start a project</a>
+      <button class="nav__burger" type="button" data-open="menu" aria-label="Menu" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<dialog class="menu" id="menu" aria-label="Menu">
+  <div class="menu__top wrap">
+    <span class="nav__brand"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#mark"/></svg><span class="nav__name">THEIA GROUP</span></span>
+    <button class="iconbtn" type="button" data-close aria-label="Close"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg></button>
+  </div>
+  <nav class="menu__links wrap" aria-label="Menu">
+    <a class="display" href="index.html" aria-current="page">Home</a>
+    <a class="display" href="work.html">What we build</a>
+    <a class="display" href="games.html">Games</a>
+    <a class="display" href="about.html">About</a>
+    <a class="display" href="contact.html">Contact</a>
+  </nav>
+  <div class="menu__foot wrap">
+    <a class="btn btn--ghost" href="he.html" lang="he" hreflang="he"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M247.15,212.42l-56-112a8,8,0,0,0-14.31,0l-21.71,43.43A88,88,0,0,1,108,126.93,103.65,103.65,0,0,0,135.69,64H160a8,8,0,0,0,0-16H104V32a8,8,0,0,0-16,0V48H32a8,8,0,0,0,0,16h87.63A87.76,87.76,0,0,1,96,116.35a87.74,87.74,0,0,1-19-31,8,8,0,1,0-15.08,5.34A103.63,103.63,0,0,0,84,127a87.55,87.55,0,0,1-52,17,8,8,0,0,0,0,16,103.46,103.46,0,0,0,64-22.08,104.18,104.18,0,0,0,51.44,21.31l-26.6,53.19a8,8,0,0,0,14.31,7.16L148.94,192h70.11l13.79,27.58A8,8,0,0,0,240,224a8,8,0,0,0,7.15-11.58ZM156.94,176,184,121.89,211.05,176Z"/></svg>עברית</a>
+    <a class="btn btn--accent" href="contact.html">Start a project</a>
+  </div>
+</dialog>
+<main id="main">
+
+<section class="scene opening" id="top">
+  <div class="set" aria-hidden="true"><img class="set__img" src="assets/plates/hero.jpg" width="2400" height="2400" alt="" decoding="async"><i class="sweep"></i><div class="host-spot opening__host" data-host="present"></div></div>
+  <div class="wrap opening__text">
+    <h1 class="opening__title display" data-hero="title">We build platforms, sites and games.</h1>
+    <p class="opening__sub" data-hero>Design, code, 3D and motion under one roof, from the first sketch to the live product.</p>
+    <div class="opening__cta" data-hero>
+      <a class="btn btn--accent" href="work.html">See what we build</a>
+      <a class="btn btn--ghost" href="contact.html">Start a project</a>
+    </div>
+    
+  </div>
+</section>
+
+<section class="acts" id="work">
+  <div class="acts__sticky">
+    <div class="set" aria-hidden="true"><img class="set__img" src="assets/plates/work.jpg" width="2400" height="2400" alt="" loading="lazy" decoding="async"><div class="acts__screen pane" data-pane="0.1296,0.1318,0.5979,0.0803,0.5796,0.6163,0.1087,0.5648"><div class="demo demo--platform acts__shot is-on" dir="ltr">
+  <aside class="pf__side">
+    <p class="pf__logo"><i></i>Relay</p>
+    <ul class="pf__nav"><li class="is-on"><i></i>Overview</li><li><i></i>Orders</li><li><i></i>Customers</li><li><i></i>Billing</li><li><i></i>Reports</li></ul>
+    <p class="pf__user"><i></i><span>Dana L.<small>Admin</small></span></p>
+  </aside>
+  <div class="pf__main">
+    <header class="pf__top"><h4>Overview</h4><span class="pf__range">Last 30 days</span><span class="pf__live"><i></i>Live</span></header>
+    <div class="pf__kpis"><div class="pf__kpi"><small>Revenue</small><b dir="ltr">$184,320</b><em dir="ltr">+12.4%</em></div><div class="pf__kpi"><small>Active users</small><b dir="ltr">12,940</b><em dir="ltr">+8.1%</em></div><div class="pf__kpi"><small>Conversion</small><b dir="ltr">4.8%</b><em dir="ltr">+0.6%</em></div></div>
+    <div class="pf__row">
+      <div class="pf__card pf__chart">
+        <p><b>Revenue</b><span>vs. previous period</span></p>
+        <svg viewBox="0 0 560 190" preserveAspectRatio="none" aria-hidden="true">
+          <path class="pf__gridline" d="M0 40H560M0 90H560M0 140H560"/>
+          <path class="pf__area" d="M0 152C50 146 86 126 140 124S226 104 280 98S366 74 420 68S506 40 560 28V190H0Z"/>
+          <path class="pf__prev" d="M0 164C50 160 86 150 140 150S226 136 280 134S366 118 420 116S506 96 560 90"/>
+          <path class="pf__line" pathLength="1" d="M0 152C50 146 86 126 140 124S226 104 280 98S366 74 420 68S506 40 560 28"/>
+        </svg>
+      </div>
+      <div class="pf__card pf__feed">
+        <p><b>Live activity</b></p>
+        <ul><li style="--n:0"><i></i><span>Order #4821</span><em class="pf__s0">Paid</em></li><li style="--n:1"><i></i><span>Order #4820</span><em class="pf__s1">Shipped</em></li><li style="--n:2"><i></i><span>New customer</span><em class="pf__s2">Signed up</em></li><li style="--n:3"><i></i><span>Order #4819</span><em class="pf__s0">Pending</em></li><li style="--n:4"><i></i><span>Invoice #1207</span><em class="pf__s1">Paid</em></li></ul>
+      </div>
+    </div>
+  </div>
+</div><div class="demo demo--store acts__shot" dir="ltr">
+  <header class="st__top"><b class="st__logo">MIRA</b><nav><span class="is-on">Lighting</span><span>Furniture</span><span>Objects</span><span>Journal</span></nav><span class="st__search">Search</span><span class="st__cart">Cart<i>2</i></span></header>
+  <div class="st__body">
+    <div class="st__photo"><img src="assets/media/demo-lamp.jpg" alt="" loading="lazy" decoding="async"><span class="st__tag">New</span></div>
+    <div class="st__info">
+      <p class="st__crumbs">Lighting / Table lamps</p>
+      <h4>Dune table lamp</h4>
+      <p class="st__price"><b dir="ltr">$240</b><s dir="ltr">$290</s></p>
+      <p class="st__desc">Hand-glazed stoneware base with a linen shade. Made in small batches.</p>
+      <p class="st__opts"><span>Colour</span><i class="is-on"></i><i></i><i></i></p>
+      <p class="st__buy"><span class="st__qty" dir="ltr">− 1 +</span><span class="st__add">Add to cart</span></p>
+      <p class="st__ship">Free delivery over $120 · 30-day returns</p>
+      <div class="st__more"><p>You may also like</p><div>
+        <figure><img src="assets/media/demo-chair.jpg" alt="" loading="lazy" decoding="async"><figcaption>Fold lounge chair<b dir="ltr">$680</b></figcaption></figure>
+        <figure><img src="assets/media/demo-vase.jpg" alt="" loading="lazy" decoding="async"><figcaption>Clay vase, tall<b dir="ltr">$95</b></figcaption></figure>
+      </div></div>
+    </div>
+  </div>
+  <p class="st__toast"><i></i>Added to cart</p>
+</div><div class="demo demo--site acts__shot" dir="ltr">
+  <div class="ws__bg"><img src="assets/media/demo-house.jpg" alt="" loading="lazy" decoding="async"></div>
+  <header class="ws__top"><b>HALDEN</b><nav><span>Projects</span><span>Studio</span><span>Journal</span><span>Contact</span></nav><span class="ws__cta">Start a project</span></header>
+  <div class="ws__hero">
+    <p class="ws__kicker">Architecture studio · Est. 2011</p>
+    <h4>Houses that belong to their hillside.</h4>
+    <p class="ws__sub">Private homes in concrete, timber and glass, drawn for the land they stand on.</p>
+    <p class="ws__btns"><span class="ws__btn">See the projects</span><span class="ws__link">Our approach</span></p>
+  </div>
+  <div class="ws__strip"><div class="ws__run"><span>Olive House</span><span>Ridge Pavilion</span><span>Stone Court</span><span>Cedar Studio</span><span>North Terrace</span><span>Olive House</span><span>Ridge Pavilion</span><span>Stone Court</span><span>Cedar Studio</span><span>North Terrace</span></div></div>
+</div><div class="demo demo--tool acts__shot" dir="ltr">
+  <header class="tl__top"><b class="tl__logo"><i></i>Dock</b><nav><span class="is-on">Schedule</span><span>Team</span><span>Rooms</span></nav><span class="tl__week">12 to 16 May</span><span class="tl__new">+ New booking</span></header>
+  <div class="tl__body">
+    <div class="tl__cal">
+      <div class="tl__days"><span></span><span>Mon 12</span><span>Tue 13</span><span>Wed 14</span><span>Thu 15</span><span>Fri 16</span></div>
+      <div class="tl__grid">
+        <span class="tl__hour" style="--s:0">09:00</span><span class="tl__hour" style="--s:1">10:00</span><span class="tl__hour" style="--s:2">11:00</span><span class="tl__hour" style="--s:3">12:00</span><span class="tl__hour" style="--s:4">13:00</span>
+        <div class="tl__ev tl__ev--a" style="--d:0;--s:0;--l:1"><b>Client call</b><small>09:00 · Room 2</small></div><div class="tl__ev tl__ev--b" style="--d:1;--s:1;--l:2"><b>Team training</b><small>10:00 · Hall</small></div><div class="tl__ev tl__ev--c tl__ev--pick" style="--d:2;--s:2;--l:2"><b>Product shoot</b><small>11:00 · Studio A</small></div><div class="tl__ev tl__ev--d" style="--d:3;--s:0;--l:1"><b>Interview</b><small>09:00 · Room 1</small></div><div class="tl__ev tl__ev--e" style="--d:0;--s:3;--l:1"><b>Design review</b><small>12:00 · Room 2</small></div><div class="tl__ev tl__ev--a tl__ev--move" style="--d:4;--s:2;--l:1"><b>Supplier visit</b><small>11:00 · Lobby</small></div><div class="tl__ev tl__ev--b" style="--d:3;--s:4;--l:1"><b>Planning</b><small>13:00 · Hall</small></div>
+      </div>
+    </div>
+    <aside class="tl__side">
+      <p class="tl__h">Booking</p>
+      <h4>Product shoot</h4>
+      <p class="tl__when">Wed 14 · 11:00 to 13:00</p>
+      <p class="tl__people"><i></i><i></i><i></i><span>+2</span></p>
+      <p class="tl__line"><span>Confirmed</span><i class="tl__switch"></i></p>
+      <p class="tl__line"><span>Room</span><b>Studio A</b></p>
+      <p class="tl__line"><span>Notify the team</span><i class="tl__switch tl__switch--late"></i></p>
+      <span class="tl__save">Save changes</span>
+    </aside>
+  </div>
+</div><div class="demo demo--ai acts__shot" dir="ltr">
+  <aside class="ai__chat">
+    <p class="ai__logo"><i></i>Brief</p>
+    <p class="ai__msg ai__msg--me">Draft a supplier agreement for 12 months, with monthly payments.</p>
+    <p class="ai__msg ai__msg--bot ai__typing"><i></i><i></i><i></i></p>
+    <p class="ai__msg ai__msg--bot ai__answer">Done. I drafted 6 sections and flagged 2 points for you to check.</p>
+    <p class="ai__chips"><span>Shorter</span><span>Add a clause</span><span>Translate</span></p>
+    <p class="ai__input">Ask for a change<i></i></p>
+  </aside>
+  <div class="ai__doc">
+    <p class="ai__bar"><span>Supplier agreement · Draft 1</span><b>Writing</b><i></i></p>
+    <div class="ai__page">
+      <h4>Supplier agreement</h4>
+      <p class="ai__meta">Between Northlight Ltd and Coral Foods · 12 months</p>
+      <p class="ai__sec" style="--n:0">1. Scope of supply</p><i class="ai__ln" style="--w:96%;--n:0"></i><i class="ai__ln" style="--w:88%;--n:1"></i><i class="ai__ln" style="--w:93%;--n:2"></i><i class="ai__ln" style="--w:61%;--n:3"></i>
+      <p class="ai__sec" style="--n:4">2. Payment terms</p><i class="ai__ln" style="--w:94%;--n:4"></i><i class="ai__ln ai__ln--mark" style="--w:90%;--n:5"></i><i class="ai__ln" style="--w:72%;--n:6"></i><p class="ai__flag" style="--n:7">To check: payment within 30 or 45 days?</p>
+      <p class="ai__sec" style="--n:7">3. Term and renewal</p><i class="ai__ln" style="--w:95%;--n:7"></i><i class="ai__ln" style="--w:84%;--n:8"></i><i class="ai__ln" style="--w:91%;--n:9"></i><i class="ai__ln" style="--w:55%;--n:10"></i>
+    </div>
+  </div>
+</div><div class="acts__drape"></div></div></div>
+    <header class="acts__head wrap">
+      <h2 class="display" data-reveal="lines">What we can build</h2>
+      <p>Five kinds of product. Every screen here is a live demo, built for this page.</p>
+    </header>
+    <div class="acts__bills">
+      <article class="bill is-on" data-act="0">
+        <p class="bill__act">Live demo</p>
+        <h3 class="bill__name display">Platforms</h3>
+        <p class="bill__kind">Web apps and SaaS</p>
+        <div class="bill__demo" aria-hidden="true"><div class="demo demo--platform" dir="ltr">
+  <aside class="pf__side">
+    <p class="pf__logo"><i></i>Relay</p>
+    <ul class="pf__nav"><li class="is-on"><i></i>Overview</li><li><i></i>Orders</li><li><i></i>Customers</li><li><i></i>Billing</li><li><i></i>Reports</li></ul>
+    <p class="pf__user"><i></i><span>Dana L.<small>Admin</small></span></p>
+  </aside>
+  <div class="pf__main">
+    <header class="pf__top"><h4>Overview</h4><span class="pf__range">Last 30 days</span><span class="pf__live"><i></i>Live</span></header>
+    <div class="pf__kpis"><div class="pf__kpi"><small>Revenue</small><b dir="ltr">$184,320</b><em dir="ltr">+12.4%</em></div><div class="pf__kpi"><small>Active users</small><b dir="ltr">12,940</b><em dir="ltr">+8.1%</em></div><div class="pf__kpi"><small>Conversion</small><b dir="ltr">4.8%</b><em dir="ltr">+0.6%</em></div></div>
+    <div class="pf__row">
+      <div class="pf__card pf__chart">
+        <p><b>Revenue</b><span>vs. previous period</span></p>
+        <svg viewBox="0 0 560 190" preserveAspectRatio="none" aria-hidden="true">
+          <path class="pf__gridline" d="M0 40H560M0 90H560M0 140H560"/>
+          <path class="pf__area" d="M0 152C50 146 86 126 140 124S226 104 280 98S366 74 420 68S506 40 560 28V190H0Z"/>
+          <path class="pf__prev" d="M0 164C50 160 86 150 140 150S226 136 280 134S366 118 420 116S506 96 560 90"/>
+          <path class="pf__line" pathLength="1" d="M0 152C50 146 86 126 140 124S226 104 280 98S366 74 420 68S506 40 560 28"/>
+        </svg>
+      </div>
+      <div class="pf__card pf__feed">
+        <p><b>Live activity</b></p>
+        <ul><li style="--n:0"><i></i><span>Order #4821</span><em class="pf__s0">Paid</em></li><li style="--n:1"><i></i><span>Order #4820</span><em class="pf__s1">Shipped</em></li><li style="--n:2"><i></i><span>New customer</span><em class="pf__s2">Signed up</em></li><li style="--n:3"><i></i><span>Order #4819</span><em class="pf__s0">Pending</em></li><li style="--n:4"><i></i><span>Invoice #1207</span><em class="pf__s1">Paid</em></li></ul>
+      </div>
+    </div>
+  </div>
+</div></div>
+        <p class="bill__line">A product people sign in to: accounts, data, payments and dashboards that stay fast as it grows.</p>
+        <dl class="bill__facts">
+          <div><dt>Includes</dt><dd>Accounts and roles, dashboards, billing, admin</dd></div>
+          <div><dt>Built with</dt><dd class="ltr">Next.js, React, Postgres, Supabase</dd></div>
+        </dl>
+        <a class="btn btn--sm bill__go" href="contact.html"><span>Start one like this</span><span class="sr-only">: Platforms</span><svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+      </article>
+      <article class="bill" data-act="1">
+        <p class="bill__act">Live demo</p>
+        <h3 class="bill__name display">Online stores</h3>
+        <p class="bill__kind">E-commerce</p>
+        <div class="bill__demo" aria-hidden="true"><div class="demo demo--store" dir="ltr">
+  <header class="st__top"><b class="st__logo">MIRA</b><nav><span class="is-on">Lighting</span><span>Furniture</span><span>Objects</span><span>Journal</span></nav><span class="st__search">Search</span><span class="st__cart">Cart<i>2</i></span></header>
+  <div class="st__body">
+    <div class="st__photo"><img src="assets/media/demo-lamp.jpg" alt="" loading="lazy" decoding="async"><span class="st__tag">New</span></div>
+    <div class="st__info">
+      <p class="st__crumbs">Lighting / Table lamps</p>
+      <h4>Dune table lamp</h4>
+      <p class="st__price"><b dir="ltr">$240</b><s dir="ltr">$290</s></p>
+      <p class="st__desc">Hand-glazed stoneware base with a linen shade. Made in small batches.</p>
+      <p class="st__opts"><span>Colour</span><i class="is-on"></i><i></i><i></i></p>
+      <p class="st__buy"><span class="st__qty" dir="ltr">− 1 +</span><span class="st__add">Add to cart</span></p>
+      <p class="st__ship">Free delivery over $120 · 30-day returns</p>
+      <div class="st__more"><p>You may also like</p><div>
+        <figure><img src="assets/media/demo-chair.jpg" alt="" loading="lazy" decoding="async"><figcaption>Fold lounge chair<b dir="ltr">$680</b></figcaption></figure>
+        <figure><img src="assets/media/demo-vase.jpg" alt="" loading="lazy" decoding="async"><figcaption>Clay vase, tall<b dir="ltr">$95</b></figcaption></figure>
+      </div></div>
+    </div>
+  </div>
+  <p class="st__toast"><i></i>Added to cart</p>
+</div></div>
+        <p class="bill__line">Catalogue, product pages, cart and checkout, built around the product instead of a template.</p>
+        <dl class="bill__facts">
+          <div><dt>Includes</dt><dd>Product pages, cart, checkout, order management</dd></div>
+          <div><dt>Built with</dt><dd class="ltr">Next.js, React, Supabase</dd></div>
+        </dl>
+        <a class="btn btn--sm bill__go" href="contact.html"><span>Start one like this</span><span class="sr-only">: Online stores</span><svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+      </article>
+      <article class="bill" data-act="2">
+        <p class="bill__act">Live demo</p>
+        <h3 class="bill__name display">Websites</h3>
+        <p class="bill__kind">Marketing sites and landing pages</p>
+        <div class="bill__demo" aria-hidden="true"><div class="demo demo--site" dir="ltr">
+  <div class="ws__bg"><img src="assets/media/demo-house.jpg" alt="" loading="lazy" decoding="async"></div>
+  <header class="ws__top"><b>HALDEN</b><nav><span>Projects</span><span>Studio</span><span>Journal</span><span>Contact</span></nav><span class="ws__cta">Start a project</span></header>
+  <div class="ws__hero">
+    <p class="ws__kicker">Architecture studio · Est. 2011</p>
+    <h4>Houses that belong to their hillside.</h4>
+    <p class="ws__sub">Private homes in concrete, timber and glass, drawn for the land they stand on.</p>
+    <p class="ws__btns"><span class="ws__btn">See the projects</span><span class="ws__link">Our approach</span></p>
+  </div>
+  <div class="ws__strip"><div class="ws__run"><span>Olive House</span><span>Ridge Pavilion</span><span>Stone Court</span><span>Cedar Studio</span><span>North Terrace</span><span>Olive House</span><span>Ridge Pavilion</span><span>Stone Court</span><span>Cedar Studio</span><span>North Terrace</span></div></div>
+</div></div>
+        <p class="bill__line">Sites with a look of their own, real motion, and pages that load fast on a phone.</p>
+        <dl class="bill__facts">
+          <div><dt>Includes</dt><dd>Design, motion, 3D, content management</dd></div>
+          <div><dt>Built with</dt><dd class="ltr">HTML, CSS, GSAP, Three.js</dd></div>
+        </dl>
+        <a class="btn btn--sm bill__go" href="contact.html"><span>Start one like this</span><span class="sr-only">: Websites</span><svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+      </article>
+      <article class="bill" data-act="3">
+        <p class="bill__act">Live demo</p>
+        <h3 class="bill__name display">Internal tools</h3>
+        <p class="bill__kind">Back offices and control panels</p>
+        <div class="bill__demo" aria-hidden="true"><div class="demo demo--tool" dir="ltr">
+  <header class="tl__top"><b class="tl__logo"><i></i>Dock</b><nav><span class="is-on">Schedule</span><span>Team</span><span>Rooms</span></nav><span class="tl__week">12 to 16 May</span><span class="tl__new">+ New booking</span></header>
+  <div class="tl__body">
+    <div class="tl__cal">
+      <div class="tl__days"><span></span><span>Mon 12</span><span>Tue 13</span><span>Wed 14</span><span>Thu 15</span><span>Fri 16</span></div>
+      <div class="tl__grid">
+        <span class="tl__hour" style="--s:0">09:00</span><span class="tl__hour" style="--s:1">10:00</span><span class="tl__hour" style="--s:2">11:00</span><span class="tl__hour" style="--s:3">12:00</span><span class="tl__hour" style="--s:4">13:00</span>
+        <div class="tl__ev tl__ev--a" style="--d:0;--s:0;--l:1"><b>Client call</b><small>09:00 · Room 2</small></div><div class="tl__ev tl__ev--b" style="--d:1;--s:1;--l:2"><b>Team training</b><small>10:00 · Hall</small></div><div class="tl__ev tl__ev--c tl__ev--pick" style="--d:2;--s:2;--l:2"><b>Product shoot</b><small>11:00 · Studio A</small></div><div class="tl__ev tl__ev--d" style="--d:3;--s:0;--l:1"><b>Interview</b><small>09:00 · Room 1</small></div><div class="tl__ev tl__ev--e" style="--d:0;--s:3;--l:1"><b>Design review</b><small>12:00 · Room 2</small></div><div class="tl__ev tl__ev--a tl__ev--move" style="--d:4;--s:2;--l:1"><b>Supplier visit</b><small>11:00 · Lobby</small></div><div class="tl__ev tl__ev--b" style="--d:3;--s:4;--l:1"><b>Planning</b><small>13:00 · Hall</small></div>
+      </div>
+    </div>
+    <aside class="tl__side">
+      <p class="tl__h">Booking</p>
+      <h4>Product shoot</h4>
+      <p class="tl__when">Wed 14 · 11:00 to 13:00</p>
+      <p class="tl__people"><i></i><i></i><i></i><span>+2</span></p>
+      <p class="tl__line"><span>Confirmed</span><i class="tl__switch"></i></p>
+      <p class="tl__line"><span>Room</span><b>Studio A</b></p>
+      <p class="tl__line"><span>Notify the team</span><i class="tl__switch tl__switch--late"></i></p>
+      <span class="tl__save">Save changes</span>
+    </aside>
+  </div>
+</div></div>
+        <p class="bill__line">Schedulers, back offices and control panels that a team works in all day.</p>
+        <dl class="bill__facts">
+          <div><dt>Includes</dt><dd>Calendars, tables, forms, permissions, exports</dd></div>
+          <div><dt>Built with</dt><dd class="ltr">React, TypeScript, Electron</dd></div>
+        </dl>
+        <a class="btn btn--sm bill__go" href="contact.html"><span>Start one like this</span><span class="sr-only">: Internal tools</span><svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+      </article>
+      <article class="bill" data-act="4">
+        <p class="bill__act">Live demo</p>
+        <h3 class="bill__name display">AI products</h3>
+        <p class="bill__kind">AI inside a real product</p>
+        <div class="bill__demo" aria-hidden="true"><div class="demo demo--ai" dir="ltr">
+  <aside class="ai__chat">
+    <p class="ai__logo"><i></i>Brief</p>
+    <p class="ai__msg ai__msg--me">Draft a supplier agreement for 12 months, with monthly payments.</p>
+    <p class="ai__msg ai__msg--bot ai__typing"><i></i><i></i><i></i></p>
+    <p class="ai__msg ai__msg--bot ai__answer">Done. I drafted 6 sections and flagged 2 points for you to check.</p>
+    <p class="ai__chips"><span>Shorter</span><span>Add a clause</span><span>Translate</span></p>
+    <p class="ai__input">Ask for a change<i></i></p>
+  </aside>
+  <div class="ai__doc">
+    <p class="ai__bar"><span>Supplier agreement · Draft 1</span><b>Writing</b><i></i></p>
+    <div class="ai__page">
+      <h4>Supplier agreement</h4>
+      <p class="ai__meta">Between Northlight Ltd and Coral Foods · 12 months</p>
+      <p class="ai__sec" style="--n:0">1. Scope of supply</p><i class="ai__ln" style="--w:96%;--n:0"></i><i class="ai__ln" style="--w:88%;--n:1"></i><i class="ai__ln" style="--w:93%;--n:2"></i><i class="ai__ln" style="--w:61%;--n:3"></i>
+      <p class="ai__sec" style="--n:4">2. Payment terms</p><i class="ai__ln" style="--w:94%;--n:4"></i><i class="ai__ln ai__ln--mark" style="--w:90%;--n:5"></i><i class="ai__ln" style="--w:72%;--n:6"></i><p class="ai__flag" style="--n:7">To check: payment within 30 or 45 days?</p>
+      <p class="ai__sec" style="--n:7">3. Term and renewal</p><i class="ai__ln" style="--w:95%;--n:7"></i><i class="ai__ln" style="--w:84%;--n:8"></i><i class="ai__ln" style="--w:91%;--n:9"></i><i class="ai__ln" style="--w:55%;--n:10"></i>
+    </div>
+  </div>
+</div></div>
+        <p class="bill__line">An AI model wired into a working product: it reads documents, drafts, answers, and hands the work back for review.</p>
+        <dl class="bill__facts">
+          <div><dt>Includes</dt><dd>Chat, document drafting, search in your files, review flow</dd></div>
+          <div><dt>Built with</dt><dd class="ltr">Claude API, Next.js, Postgres</dd></div>
+        </dl>
+        <a class="btn btn--sm bill__go" href="contact.html"><span>Start one like this</span><span class="sr-only">: AI products</span><svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+      </article>
+    </div>
+    <div class="acts__nav" role="group" aria-label="What we can build">
+      <button class="acts__arrow" type="button" data-acts="prev" aria-label="Previous example"><svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg></button>
+      <p class="acts__count mono ltr" aria-live="polite"><span data-acts-now>01</span><span class="acts__of">/</span><span>05</span></p>
+      <button class="acts__arrow" type="button" data-acts="next" aria-label="Next example"><svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></button>
+    </div>
+    
+  </div>
+</section>
+
+<section class="games" id="games">
+  <div class="games__top scene">
+    <div class="set" aria-hidden="true"><img class="set__img" src="assets/plates/games.jpg" width="2400" height="2400" alt="" loading="lazy" decoding="async"><i class="glow glow--blue"></i><i class="glow glow--pink"></i></div>
+    <header class="games__head wrap">
+      <p class="kicker" data-reveal="fade">Games</p>
+      <h2 class="display" data-reveal="lines">We build games too.</h2>
+      <p class="lead" data-reveal="fade">Our game team ships browser shooters under our own name, and original titles for iGaming at THEIA Studio.</p>
+    </header>
+  </div>
+  <div class="wrap">
+    <ul class="wall">
+      <li class="game game--xl" data-flip>
+        <a class="game__link" href="https://sierraarena.com" target="_blank" rel="noopener"><span class="game__frame"><img class="game__img" src="assets/media/sierra-arena.jpg" width="1600" height="900" alt="Sierra Arena: a first-person firefight in a desert arena." loading="lazy" decoding="async"></span>
+          <span class="game__row"><span class="game__name display">Sierra Arena</span><span class="tag tag--live">Live</span></span></a>
+        <p class="game__kind">Independent, Co-op hero shooter</p>
+        <p class="game__line">A free hero shooter that runs in the browser. Pick a hero and hold the waves with bots or up to three friends online.</p>
+        <p class="game__go"><a href="https://sierraarena.com" target="_blank" rel="noopener">Play it now<span class="sr-only">: Sierra Arena</span><svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a></p>
+      </li>
+      <li class="game game--l" data-flip>
+        <div class="game__link"><span class="game__frame"><img class="game__img" src="assets/media/undeniable.jpg" width="1280" height="720" alt="UNDENIABLE: a soldier at a desert forward base." loading="lazy" decoding="async"></span>
+          <span class="game__row"><span class="game__name display">UNDENIABLE</span><span class="tag">In development</span></span></div>
+        <p class="game__kind">Independent, Realistic squad shooter</p>
+        <p class="game__line">Co-op operations across four realistic maps, built on the same browser engine.</p>
+        
+      </li>
+      <li class="game game--l" data-flip>
+        <a class="game__link" href="https://theiastudio.io" target="_blank" rel="noopener"><span class="game__frame"><img class="game__img" src="assets/media/clout-cat.jpg" width="1280" height="720" alt="Clout Cat key art: cartoon reaction characters on a neon stage." loading="lazy" decoding="async"></span>
+          <span class="game__row"><span class="game__name display">Clout Cat</span><span class="tag tag--live">Live</span></span></a>
+        <p class="game__kind">THEIA Studio, Burst game</p>
+        <p class="game__line">Every reaction pumps the post, every Hype Check locks it in.</p>
+        <p class="game__go"><a href="https://theiastudio.io" target="_blank" rel="noopener">See it at THEIA Studio<span class="sr-only">: Clout Cat</span><svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a></p>
+      </li>
+      <li class="game game--m" data-flip>
+        <a class="game__link" href="https://theiastudio.io" target="_blank" rel="noopener"><span class="game__frame"><img class="game__img" src="assets/media/retrograde.jpg" width="1280" height="720" alt="Retrograde key art: a golden sun inside brass rings." loading="lazy" decoding="async"></span>
+          <span class="game__row"><span class="game__name display">Retrograde</span><span class="tag">In production</span></span></a>
+        <p class="game__kind">THEIA Studio, Cluster slot</p>
+        <p class="game__line">Seven planets in a brass orrery.</p>
+        <p class="game__go"><a href="https://theiastudio.io" target="_blank" rel="noopener">See it at THEIA Studio<span class="sr-only">: Retrograde</span><svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a></p>
+      </li>
+      <li class="game game--m" data-flip>
+        <a class="game__link" href="https://theiastudio.io" target="_blank" rel="noopener"><span class="game__frame"><img class="game__img" src="assets/media/last-step.jpg" width="1280" height="720" alt="Last Step key art: a stone bridge in a jungle temple." loading="lazy" decoding="async"></span>
+          <span class="game__row"><span class="game__name display">Last Step</span><span class="tag">In production</span></span></a>
+        <p class="game__kind">THEIA Studio, Instant win</p>
+        <p class="game__line">Plant your flag on tile 2 to 6, then cross the temple bridge.</p>
+        <p class="game__go"><a href="https://theiastudio.io" target="_blank" rel="noopener">See it at THEIA Studio<span class="sr-only">: Last Step</span><svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a></p>
+      </li>
+    </ul>
+    <div class="games__foot" data-reveal="fade">
+      <p class="games__note">18+ only. THEIA Studio titles are real-money games for licensed operators.</p>
+      <a class="btn btn--quiet" href="games.html">All games<svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="craft" id="craft">
+  <div class="wrap">
+    <header class="sec-head craft__head">
+      <p class="kicker" data-reveal="fade">How we work</p>
+      <h2 class="display" data-reveal="lines">One team, four layers</h2>
+      <p class="lead" data-reveal="fade">Every product we build goes through the same four layers, inside one team.</p>
+    </header>
+  </div>
+  <div class="craft__stage stage">
+    <div class="set" aria-hidden="true"><img class="set__img" src="assets/plates/craft.jpg" width="2400" height="1800" alt="" loading="lazy" decoding="async"></div>
+    <ol class="craft__list" data-reveal-group>
+      <li class="craft__item" style="--p:0.14">
+        <span class="craft__num mono ltr" aria-hidden="true">01</span>
+        <h3 class="craft__word display">Product</h3>
+        <p class="craft__text">What it is for, who uses it and what happens on the first screen. Decided before the first pixel.</p>
+      </li>
+      <li class="craft__item" style="--p:0.33">
+        <span class="craft__num mono ltr" aria-hidden="true">02</span>
+        <h3 class="craft__word display">Design</h3>
+        <p class="craft__text">One visual language per product, from the type to the empty states. No templates.</p>
+      </li>
+      <li class="craft__item" style="--p:0.5">
+        <span class="craft__num mono ltr" aria-hidden="true">03</span>
+        <h3 class="craft__word display">Engineering</h3>
+        <p class="craft__text">Front end, back end, data and payments. Fast pages that hold up on a phone.</p>
+      </li>
+      <li class="craft__item" style="--p:0.71">
+        <span class="craft__num mono ltr" aria-hidden="true">04</span>
+        <h3 class="craft__word display">Motion and 3D</h3>
+        <p class="craft__text">Animation that explains what just happened, and 3D where it earns its place.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="group" id="group">
+  <div class="group__stage stage">
+    <div class="set" aria-hidden="true"><img class="set__img" src="assets/plates/group.jpg" width="2400" height="1800" alt="" loading="lazy" decoding="async"><i class="glow glow--neon"></i><i class="glow glow--warm"></i></div>
+  </div>
+  <header class="group__head">
+    <h2 class="display" data-reveal="lines">THEIA GROUP</h2>
+    <p class="lead" data-reveal="fade">Two houses under one name. The studio makes original games. This house builds the platforms, sites and interfaces around them, and for clients.</p>
+  </header>
+  <div class="group__houses" data-reveal-group>
+    <article class="house">
+      <h3 class="house__name display">THEIA Studio</h3>
+      <p class="house__text">Original games for iGaming. Math, art and motion, designed and built in one place.</p>
+      <a class="btn btn--quiet" href="https://theiastudio.io" target="_blank" rel="noopener">Visit the studio<svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a>
+    </article>
+    <article class="house">
+      <h3 class="house__name display">Platforms and interfaces</h3>
+      <p class="house__text">Products, stores, tools and sites, built end to end.</p>
+      <a class="btn btn--quiet" href="work.html">See what we build<svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+    </article>
+  </div>
+</section>
+
+<section class="cta" id="start">
+  <div class="cta__stage stage">
+  <div class="set" aria-hidden="true"><img class="set__img" src="assets/plates/cta.jpg" width="2400" height="1800" alt="" loading="lazy" decoding="async"><div class="host-spot cta__host" data-host="bow"></div></div>
+  <div class="wrap cta__wrap">
+    <div class="cta__body">
+      <p class="kicker" data-reveal="fade">Contact</p>
+      <h2 class="cta__title display" data-reveal="lines">Have something to build?</h2>
+      <p class="lead" data-reveal="fade">Tell us what it should do. Our team will get back to you.</p>
+      <p data-reveal="fade"><a class="btn btn--lg" href="contact.html" data-magnet>Start a project<svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a></p>
+    </div>
+  </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <a class="nav__brand" href="index.html"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#mark"/></svg><span class="nav__name">THEIA GROUP</span></a>
+      <p class="foot__role">Platforms, websites, interfaces and games</p>
+      
+    </div>
+    <nav class="foot__links" aria-label="Menu">
+      <a href="work.html">What we build</a>
+      <a href="games.html">Games</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="foot__side">
+      <a href="mailto:support@vibecode.co.il" class="ltr">support@vibecode.co.il</a>
+      
+      
+      <a href="he.html" lang="he" hreflang="he">עברית</a>
+    </div>
+  </div>
+  <div class="wrap foot__base">
+    <p>© 2026 THEIA GROUP. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
