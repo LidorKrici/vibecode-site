@@ -20,7 +20,7 @@
 <meta property="og:url" content="https://vibecode.co.il/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<script>(function(){var d=document.documentElement;d.classList.remove('no-js');d.classList.add('js');try{if(sessionStorage.getItem('arrive')){sessionStorage.removeItem('arrive');d.classList.add('arrive')}}catch(e){}if(location.protocol!=='file:'){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='assets/fonts/archivo-latin-wdth-normal.woff2';document.head.appendChild(l)}})();</script>
+<script>(function(){var d=document.documentElement;d.classList.remove('no-js');d.classList.add('js');try{var a=JSON.parse(localStorage.getItem('vc_a11y')||'{}');if(a.t)d.classList.add('a11y-t'+a.t);['contrast','links','font','still'].forEach(function(k){if(a[k])d.classList.add('a11y-'+k)})}catch(e){}try{if(sessionStorage.getItem('arrive')){sessionStorage.removeItem('arrive');d.classList.add('arrive')}}catch(e){}if(location.protocol!=='file:'){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='assets/fonts/archivo-latin-wdth-normal.woff2';document.head.appendChild(l)}})();</script>
 <link rel="stylesheet" href="assets/app.css">
 <script type="speculationrules">{"prefetch":[{"urls":["work.html","games.html","play.html","brief.html","about.html","contact.html"],"eagerness":"moderate"}]}</script>
 </head>
@@ -46,7 +46,8 @@
       <a href="contact.html">Contact</a>
     </nav>
     <div class="nav__tools">
-      <a class="nav__lang" href="he.html" lang="he" hreflang="he" aria-label="לגרסה בעברית">עברית</a>
+      <button class="nav__a11y iconbtn" type="button" data-open="a11y" aria-haspopup="dialog" aria-label="Accessibility settings" title="Accessibility settings"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M255.59,189.47a8,8,0,0,0-10.12-5.06l-17.42,5.81-28.9-57.8A8,8,0,0,0,192,128H112V104h56a8,8,0,0,0,0-16H112V79a32,32,0,1,0-16,0V89.81A72,72,0,0,0,112,232c33.52,0,63.69-22.71,71.75-54a8,8,0,1,0-15.5-4C162.09,198,137.91,216,112,216A56,56,0,0,1,96,106.34V136a8,8,0,0,0,8,8h83.05l29.79,59.58a8,8,0,0,0,9.69,4l24-8A8,8,0,0,0,255.59,189.47ZM88,48a16,16,0,1,1,16,16A16,16,0,0,1,88,48Z"/></svg></button>
+      <a class="nav__lang" href="he.html" lang="he" hreflang="he" aria-label="עברית, Hebrew version">עברית</a>
       <a class="btn btn--accent btn--sm nav__cta" href="brief.html">Start a project</a>
       <button class="nav__burger" type="button" data-open="menu" aria-label="Menu" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></svg></button>
     </div>
@@ -524,8 +525,47 @@
   </div>
   <div class="wrap foot__base">
     <p>© 2026 Vibe Code. All rights reserved.</p>
+    <nav class="foot__legal" aria-label="Legal">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="accessibility.html">Accessibility</a>
+      <a href="terms.html">Terms of use</a>
+      <button type="button" data-open="a11y" aria-haspopup="dialog">Accessibility settings</button>
+    </nav>
   </div>
 </footer>
+
+<dialog class="a11y" id="a11y" aria-labelledby="a11y-title" data-lenis-prevent>
+  <div class="a11y__head">
+    <h2 class="a11y__title" id="a11y-title"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M255.59,189.47a8,8,0,0,0-10.12-5.06l-17.42,5.81-28.9-57.8A8,8,0,0,0,192,128H112V104h56a8,8,0,0,0,0-16H112V79a32,32,0,1,0-16,0V89.81A72,72,0,0,0,112,232c33.52,0,63.69-22.71,71.75-54a8,8,0,1,0-15.5-4C162.09,198,137.91,216,112,216A56,56,0,0,1,96,106.34V136a8,8,0,0,0,8,8h83.05l29.79,59.58a8,8,0,0,0,9.69,4l24-8A8,8,0,0,0,255.59,189.47ZM88,48a16,16,0,1,1,16,16A16,16,0,0,1,88,48Z"/></svg>Accessibility</h2>
+    <button class="iconbtn" type="button" data-close aria-label="Close"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg></button>
+  </div>
+  <div class="a11y__size" role="group" aria-labelledby="a11y-size">
+    <p class="a11y__label" id="a11y-size"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M87.24,52.59a8,8,0,0,0-14.48,0l-64,136a8,8,0,1,0,14.48,6.81L39.9,160h80.2l16.66,35.4a8,8,0,1,0,14.48-6.81ZM47.43,144,80,74.79,112.57,144ZM200,96c-12.76,0-22.73,3.47-29.63,10.32a8,8,0,0,0,11.26,11.36c3.8-3.77,10-5.68,18.37-5.68,13.23,0,24,9,24,20v3.22A42.76,42.76,0,0,0,200,128c-22.06,0-40,16.15-40,36s17.94,36,40,36a42.73,42.73,0,0,0,24-7.25,8,8,0,0,0,16-.75V132C240,112.15,222.06,96,200,96Zm0,88c-13.23,0-24-9-24-20s10.77-20,24-20,24,9,24,20S213.23,184,200,184Z"/></svg>Text size</p>
+    <div class="a11y__steps">
+      <button type="button" aria-pressed="true" data-a11y-size="0"><span style="font-size:1em">Normal</span></button><button type="button" aria-pressed="false" data-a11y-size="1"><span style="font-size:1.13em">Large</span></button><button type="button" aria-pressed="false" data-a11y-size="2"><span style="font-size:1.26em">Larger</span></button>
+    </div>
+  </div>
+  <div class="a11y__list">
+    <button class="a11y__toggle" type="button" aria-pressed="false" data-a11y="contrast"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,16.37a86.4,86.4,0,0,1,16,3V212.67a86.4,86.4,0,0,1-16,3Zm32,9.26a87.81,87.81,0,0,1,16,10.54V195.83a87.81,87.81,0,0,1-16,10.54ZM40,128a88.11,88.11,0,0,1,80-87.63V215.63A88.11,88.11,0,0,1,40,128Zm160,50.54V77.46a87.82,87.82,0,0,1,0,101.08Z"/></svg><span class="a11y__label">High contrast</span><span class="a11y__switch" aria-hidden="true"></span></button>
+    <button class="a11y__toggle" type="button" aria-pressed="false" data-a11y="links"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M165.66,90.34a8,8,0,0,1,0,11.32l-64,64a8,8,0,0,1-11.32-11.32l64-64A8,8,0,0,1,165.66,90.34ZM215.6,40.4a56,56,0,0,0-79.2,0L106.34,70.45a8,8,0,0,0,11.32,11.32l30.06-30a40,40,0,0,1,56.57,56.56l-30.07,30.06a8,8,0,0,0,11.31,11.32L215.6,119.6a56,56,0,0,0,0-79.2ZM138.34,174.22l-30.06,30.06a40,40,0,1,1-56.56-56.57l30.05-30.05a8,8,0,0,0-11.32-11.32L40.4,136.4a56,56,0,0,0,79.2,79.2l30.06-30.07a8,8,0,0,0-11.32-11.31Z"/></svg><span class="a11y__label">Highlight links</span><span class="a11y__switch" aria-hidden="true"></span></button>
+    <button class="a11y__toggle" type="button" aria-pressed="false" data-a11y="font"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M208,56V88a8,8,0,0,1-16,0V64H136V192h24a8,8,0,0,1,0,16H96a8,8,0,0,1,0-16h24V64H64V88a8,8,0,0,1-16,0V56a8,8,0,0,1,8-8H200A8,8,0,0,1,208,56Z"/></svg><span class="a11y__label">Readable font</span><span class="a11y__switch" aria-hidden="true"></span></button>
+    <button class="a11y__toggle" type="button" aria-pressed="false" data-a11y="still"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216ZM112,96v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0Zm48,0v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0Z"/></svg><span class="a11y__label">Stop animations</span><span class="a11y__switch" aria-hidden="true"></span></button>
+  </div>
+  <p class="a11y__note" data-a11y-stillnote hidden>The page reloads to stop everything that moves.</p>
+  <div class="a11y__foot">
+    <button class="btn btn--sm btn--ghost" type="button" data-a11y-reset><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M224,128a96,96,0,0,1-94.71,96H128A95.38,95.38,0,0,1,62.1,197.8a8,8,0,0,1,11-11.63A80,80,0,1,0,71.43,71.39a3.07,3.07,0,0,1-.26.25L44.59,96H72a8,8,0,0,1,0,16H24a8,8,0,0,1-8-8V56a8,8,0,0,1,16,0V85.8L60.25,60A96,96,0,0,1,224,128Z"/></svg>Reset</button>
+    <a class="btn btn--sm btn--quiet" href="accessibility.html">Accessibility statement</a>
+  </div>
+  <p class="a11y__note">Your settings are kept in this browser.</p>
+</dialog>
+
+<div class="notice" id="notice" role="region" aria-label="Privacy notice" hidden>
+  <p class="notice__text">No cookies here. To improve the site we count visits anonymously, with our own system and no third-party tools. <a href="privacy.html">Privacy policy</a></p>
+  <div class="notice__actions">
+    <button class="btn btn--sm btn--accent" type="button" data-notice="ok">Got it</button>
+    <button class="btn btn--sm btn--quiet" type="button" data-notice="no">Do not count me</button>
+  </div>
+</div>
 
 <script src="assets/app.js" defer></script>
 </body>
