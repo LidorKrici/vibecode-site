@@ -188,7 +188,7 @@
       <h2 class="display" data-reveal="lines">מה אנחנו יכולים לבנות</h2>
       <p>חמישה סוגי מוצרים. כל מסך כאן הוא הדגמה חיה, שנבנתה לעמוד הזה.</p>
     </header>
-    <div class="acts__bills">
+    <div class="acts__bills" data-rail data-rail-label="מה אנחנו יכולים לבנות" data-prev="הקודם" data-next="הבא" data-go="מעבר ל-{n} מתוך {total}">
       <article class="bill is-on" data-act="0">
         <p class="bill__act">הדגמה חיה</p>
         <h3 class="bill__name display">פלטפורמות</h3>
@@ -362,13 +362,15 @@
     <h2 class="display" data-reveal="lines">AI שעובד בשבילכם</h2>
     <p class="lead" data-reveal="fade">מעבר לבנייה, אנחנו מכניסים בינה מלאכותית לעבודה היומיומית של עסקים, ומלמדים איך להשתמש בה.</p>
   </header>
-  <div class="group__houses" data-reveal-group>
+  <div class="group__houses" data-reveal-group data-rail data-rail-label="AI שעובד בשבילכם" data-prev="הקודם" data-next="הבא" data-go="מעבר ל-{n} מתוך {total}">
     <article class="house">
+      <div class="house__pic" aria-hidden="true" style="background-image:url(assets/plates/ai.jpg);background-position:34% 44%"></div>
       <h3 class="house__name display">הטמעת AI בעסקים</h3>
       <p class="house__text">ממפים איך העסק עובד, מוצאים איפה AI חוסך זמן אמיתי, ומחברים אותו לכלים שהצוות כבר עובד איתם: שירות לקוחות, מסמכים, מכירות ותפעול.</p>
       <a class="btn btn--quiet" href="he-contact.html">לדבר על העסק שלכם<svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
     </article>
     <article class="house">
+      <div class="house__pic" aria-hidden="true" style="background-image:url(assets/plates/ai.jpg);background-position:99% 38%"></div>
       <h3 class="house__name display">שיעורים פרטיים ב-AI</h3>
       <p class="house__text">אחד על אחד או לצוות, על כל הפלטפורמות: ChatGPT, Claude, Gemini, כלי תמונה ווידאו, ואוטומציות. למתחילים ולמתקדמים.</p>
       <a class="btn btn--quiet" href="he-contact.html">לקבוע שיעור<svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
@@ -376,7 +378,7 @@
   </div>
 </section>
 
-<section class="games" id="games">
+<section class="games games--home" id="games">
   <div class="games__top scene">
     <div class="set" aria-hidden="true"><img class="set__img" src="assets/plates/games.jpg" width="2400" height="2400" alt="" loading="lazy" decoding="async"><i class="glow glow--blue"></i><i class="glow glow--pink"></i></div>
     <header class="games__head wrap">
@@ -386,6 +388,32 @@
     </header>
   </div>
   <div class="wrap">
+    <div class="kinds" data-rail data-rail-label="משחקים" data-prev="הקודם" data-next="הבא" data-go="מעבר ל-{n} מתוך {total}">
+      <article class="kind kind--shooters">
+        <div class="kind__cover"><img class="kind__img" src="assets/media/sierra-arena.jpg" width="1600" height="900" alt="" loading="lazy" decoding="async"></div>
+        <div class="kind__body">
+          <p class="kind__count mono">2 משחקים</p>
+          <h3 class="kind__name display">יריות ומולטיפלייר</h3>
+          <p class="kind__line">משחקי יריות שרצים בדפדפן: לבד מול בוטים או עם חברים ברשת. בלי להוריד כלום.</p>
+          
+          <p class="kind__names ltr">Sierra Arena · UNDENIABLE</p>
+          <a class="btn btn--sm btn--ghost kind__go" href="he-play.html">לשחק עכשיו<svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+        </div>
+      </article>
+      <article class="kind kind--casino">
+        <div class="kind__cover"><img class="kind__img" src="assets/media/clout-cat.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async"></div>
+        <div class="kind__body">
+          <p class="kind__count mono">7 משחקים</p>
+          <h3 class="kind__name display">משחקי קזינו</h3>
+          <p class="kind__line">סלוטים ומשחקי זכייה מיידית מקוריים של THEIA Studio, למפעילים מורשים. לגילאי 18 ומעלה.</p>
+          <ul class="kind__thumbs" style="--n:4" aria-hidden="true">
+            <li><img class="kind__thumb" src="assets/media/retrograde.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async"></li><li><img class="kind__thumb" src="assets/media/last-step.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async"></li><li><img class="kind__thumb" src="assets/media/hodl.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async"></li><li><img class="kind__thumb" src="assets/media/beat-drop.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async"></li>
+          </ul>
+          <p class="kind__names ltr">Clout Cat · Retrograde · Last Step <bdi>+4</bdi></p>
+          <a class="btn btn--sm btn--ghost kind__go" href="https://theiastudio.io" target="_blank" rel="noopener">לעמוד ב-THEIA Studio<svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a>
+        </div>
+      </article>
+    </div>
     <ul class="wall">
       <li class="game game--xl" data-flip>
         <a class="game__link" href="https://sierraarena.com" target="_blank" rel="noopener"><span class="game__frame"><img class="game__img" src="assets/media/sierra-arena.jpg" width="1600" height="900" alt="Sierra Arena: קרב בגוף ראשון בזירה מדברית." loading="lazy" decoding="async"></span>
@@ -473,13 +501,15 @@
     <h2 class="display" data-reveal="lines">חלק מ-THEIA GROUP</h2>
     <p class="lead" data-reveal="fade">שני בתים תחת שם אחד. הסטודיו יוצר משחקים מקוריים. הבית הזה בונה את הפלטפורמות, האתרים והממשקים שסביבם, וגם עבור לקוחות.</p>
   </header>
-  <div class="group__houses" data-reveal-group>
+  <div class="group__houses" data-reveal-group data-rail data-rail-label="THEIA GROUP" data-prev="הקודם" data-next="הבא" data-go="מעבר ל-{n} מתוך {total}">
     <article class="house">
+      <div class="house__pic" aria-hidden="true" style="background-image:url(assets/plates/group.jpg);background-position:47% 38%"></div>
       <h3 class="house__name display">THEIA Studio</h3>
       <p class="house__text">משחקים מקוריים ל-iGaming. מתמטיקה, אמנות ותנועה, מעוצבים ונבנים במקום אחד.</p>
       <a class="btn btn--quiet" href="https://theiastudio.io" target="_blank" rel="noopener">לאתר הסטודיו<svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a>
     </article>
     <article class="house">
+      <div class="house__pic" aria-hidden="true" style="background-image:url(assets/plates/group.jpg);background-position:100% 43%"></div>
       <h3 class="house__name display">פלטפורמות וממשקים</h3>
       <p class="house__text">מוצרים, חנויות, כלים ואתרים, שנבנים מקצה לקצה.</p>
       <a class="btn btn--quiet" href="he-work.html">מה אנחנו בונים<svg class="icon icon--dir" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
